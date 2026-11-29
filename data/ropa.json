@@ -1,9 +1,51 @@
 {
   "productos": [
     {
+  "numero": "29",
+  "nombre": "Track pants verde",
+  "precio": "$14.00",
+  "badge": "Nuevo",
+  "categoria": "pantalones",
+  "marca": "nike",
+  "genero": "Unisex",
+  "material": "Algodón 100%",
+  "origen": "Caracas",
+  "descripcion": "Viste con el mejor calidad.",
+  "stock": "3",
+  "imagenes": [
+    "imagenes_ropa/Track pants verde.jpg"
+    ],
+  "tallas": ["talla unica"],
+  "tallas_agotadas": [""],
+  "colores": ["Rojo", "Negro", "Blanco", "Gris", "Azul", "Verde"],
+  "colores_agotados": [""],
+  "categoria_link": "pantalones.html"
+},
+  {
+  "numero": "28",
+  "nombre": "Track pants blanco",
+  "precio": "$14.00",
+  "badge": "Nuevo",
+  "categoria": "pantalones",
+  "marca": "nike",
+  "genero": "Unisex",
+  "material": "Algodón 100%",
+  "origen": "Caracas",
+  "descripcion": "Viste con el mejor calidad.",
+  "stock": "3",
+  "imagenes": [
+    "imagenes_ropa/Track pants blanco.jpg"
+    ],
+  "tallas": ["talla unica"],
+  "tallas_agotadas": [""],
+  "colores": ["Rojo", "Negro", "Blanco", "Gris", "Azul", "Verde"],
+  "colores_agotados": [""],
+  "categoria_link": "pantalones.html"
+},
+    {
   "numero": "27",
   "nombre": "Oversized Amiri Gris",
-  "precio": "$20.00",
+  "precio": "$25.00",
   "badge": "Nuevo",
   "categoria": "Camisetas",
   "marca": "Amiri",
@@ -24,7 +66,7 @@
     {
   "numero": "26",
   "nombre": "Oversized Amiri Negra",
-  "precio": "$20.00",
+  "precio": "$25.00",
   "badge": "Nuevo",
   "categoria": "Camisetas",
   "marca": "Amiri",
@@ -45,7 +87,7 @@
     {
   "numero": "25",
   "nombre": "Oversized Amiri",
-  "precio": "$20.00",
+  "precio": "$25.00",
   "badge": "Nuevo",
   "categoria": "Camisetas",
   "marca": "Amiri",
@@ -66,7 +108,7 @@
     {
   "numero": "24",
   "nombre": "Oversized Moncler",
-  "precio": "$20.00",
+  "precio": "$25.00",
   "badge": "Nuevo",
   "categoria": "Camisetas",
   "marca": "Amiri",
@@ -87,7 +129,7 @@
       {
   "numero": "23",
   "nombre": "Amiri Rhinestone",
-  "precio": "$20.00",
+  "precio": "$25.00",
   "badge": "Nuevo",
   "categoria": "Camisetas",
   "marca": "Amiri",
@@ -108,7 +150,7 @@
     {
   "numero": "22",
   "nombre": "Oversized Louis Vuitton",
-  "precio": "$20.00",
+  "precio": "$25.00",
   "badge": "Nuevo",
   "categoria": "Camisetas",
   "marca": "Nike",
@@ -129,7 +171,7 @@
     {
   "numero": "21",
   "nombre": "Nike Sportswear",
-  "precio": "$20.00",
+  "precio": "$25.00",
   "badge": "Nuevo",
   "categoria": "Camisetas",
   "marca": "Nike",
@@ -150,7 +192,7 @@
     {
   "numero": "20",
   "nombre": "Oversized New  York",
-  "precio": "$20.00",
+  "precio": "$25.00",
   "badge": "Nuevo",
   "categoria": "Camisetas",
   "marca": "NY",
@@ -173,7 +215,7 @@
     {
   "numero": "19",
   "nombre": "Oversized Amire Azul",
-  "precio": "$20.00",
+  "precio": "$25.00",
   "badge": "Nuevo",
   "categoria": "Camisetas",
   "marca": "Amiri",
@@ -194,7 +236,7 @@
     {
   "numero": "18",
   "nombre": "Oversized Amire Blanca",
-  "precio": "$20.00",
+  "precio": "$25.00",
   "badge": "Nuevo",
   "categoria": "Camisetas",
   "marca": "Amiri",
@@ -215,7 +257,7 @@
     {
   "numero": "17",
   "nombre": "Oversized Louis Vuitton Blanca",
-  "precio": "$20.00",
+  "precio": "$25.00",
   "badge": "Nuevo",
   "categoria": "Camisetas",
   "marca": "Louis Vuitton",
@@ -236,7 +278,7 @@
     {
   "numero": "16",
   "nombre": "Oversized Gris Louis Vuitton",
-  "precio": "$20.00",
+  "precio": "$25.00",
   "badge": "Nuevo",
   "categoria": "Camisetas",
   "marca": "Louis Vuitton",
@@ -257,7 +299,7 @@
     {
   "numero": "15",
   "nombre": "Oversized Prada",
-  "precio": "$20.00",
+  "precio": "$25.00",
   "badge": "Nuevo",
   "categoria": "Camisetas",
   "marca": "Prada",
@@ -427,7 +469,7 @@
       {
   "numero": "7",
   "nombre": "Oversized Most Wanted",
-  "precio": "$18.00",
+  "precio": "$25.00",
   "badge": "Nuevo",
   "categoria": "Camisetas",
   "marca": "Most Wanted",
