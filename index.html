@@ -9,25 +9,85 @@
     <link rel="preload" as="style" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" onload="this.onload=null;this.rel='stylesheet'">
     <noscript><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"></noscript>
     
-    <link rel="stylesheet" href="/tienda_zapatos/css/styles-v2.css">
+    <link rel="stylesheet" href="/tienda_zapatos/css/styles-v2.css?v=5">
     <link rel="stylesheet" href="/tienda_zapatos/css/buscador.css">
+    <link rel="stylesheet" href="/tienda_zapatos/css/intro-nike.css?v=5">
+    <link rel="stylesheet" href="/tienda_zapatos/css/marquee.css?v=5">
     
     <link rel="preload" as="image" href="/tienda_zapatos/zapatos/imagenes/image.jpg" fetchpriority="high">
 </head>
-<body>
-    <!-- HEADER COMPARTIDO -->
+<body class="intro-active">
+
+    <!-- ===== INTRO CINEMÁTICA ===== -->
+    <div class="intro-overlay" id="introOverlay">
+        <div class="intro-brand">
+            JR
+            <span>SPORT SHOP</span>
+        </div>
+        <div class="intro-line"></div>
+    </div>
+
+    <!-- ===== HEADER COMPARTIDO ===== -->
     <div id="header-container"></div>
 
-    <!-- HERO -->
+    <!-- ===== BARRA DE MARCAS EN MOVIMIENTO (DEBAJO DEL HEADER) ===== -->
+    <section class="brands-marquee" aria-label="Marcas disponibles">
+        <div class="marquee-track">
+            <div class="marquee-content">
+                <span>NIKE</span>
+                <span class="dot"></span>
+                <span>ADIDAS</span>
+                <span class="dot"></span>
+                <span>NEW BALANCE</span>
+                <span class="dot"></span>
+                <span>PUMA</span>
+                <span class="dot"></span>
+                <span>JORDAN</span>
+                <span class="dot"></span>
+                <span>DIOR</span>
+                <span class="dot"></span>
+                <span>VANS</span>
+                <span class="dot"></span>
+            </div>
+            <div class="marquee-content" aria-hidden="true">
+                <span>NIKE</span>
+                <span class="dot"></span>
+                <span>ADIDAS</span>
+                <span class="dot"></span>
+                <span>NEW BALANCE</span>
+                <span class="dot"></span>
+                <span>PUMA</span>
+                <span class="dot"></span>
+                <span>JORDAN</span>
+                <span class="dot"></span>
+                <span>DIOR</span>
+                <span class="dot"></span>
+                <span>VANS</span>
+                <span class="dot"></span>
+            </div>
+        </div>
+    </section>
+
+        <!-- ===== HERO HÍBRIDO (ZAPATO + TU FOTO IA) ===== -->
     <section class="hero-banner" id="novedades">
+        <!-- Fondo: zapato a la izquierda -->
         <div class="hero-background">
-            <img src="/tienda_zapatos/zapatos/imagenes/image.jpg" 
-                 alt="Zapatos" 
+            <img src="/tienda_zapatos/zapatos/imagenes/image.jpg"
+                 alt="Zapatos Nike"
                  class="hero-bg-image"
                  fetchpriority="high">
             <div class="hero-overlay"></div>
         </div>
-        
+
+        <!-- Tu foto IA a la derecha -->
+        <div class="hero-portrait">
+            <img src="/tienda_zapatos/zapatos/imagenes/portada-jr.png"
+                 alt="Jehovan Rincón - JR Sport Shop"
+                 class="hero-portrait-img"
+                 fetchpriority="high">
+        </div>
+
+        <!-- Texto a la izquierda -->
         <div class="container hero-content-wrapper">
             <div class="hero-content">
                 <div class="hero-brand">
@@ -45,40 +105,67 @@
         </div>
     </section>
 
-    <!-- VIDEO -->
+    <!-- ===== VIDEO PRO ===== -->
     <section class="video-section" id="video">
         <div class="container">
             <div class="video-header">
+                <span class="video-eyebrow">COLECCIÓN</span>
                 <h2>Nuestra <span>Colección en Movimiento</span></h2>
                 <p>Descubre la elegancia y comodidad de nuestros zapatos</p>
             </div>
-            
-            <div class="video-container">
-                <div class="video-wrapper">
-                    <video loop autoplay muted playsinline loading="lazy">
-                        <source src="/tienda_zapatos/videos/video2.mp4" type="video/mp4">
+
+            <div class="video-showcase">
+                <div class="video-frame">
+                    <video
+                        class="video-pro"
+                        id="promoVideo"
+                        playsinline
+                        muted
+                        loop
+                        autoplay
+                        preload="auto"
+                        aria-label="Video de colección JR Sport Shop">
+                        <source src="/tienda_zapatos/videos/document_4974682854555387857.mp4" type="video/mp4">
+                        Tu navegador no soporta video HTML5.
                     </video>
+
+                    <div class="video-shine"></div>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- CONTACTO -->
+    <!-- ===== CONTACTO / REDES ===== -->
     <section class="contacto">
         <div class="container">
-            <div class="social-icons"></div>
+            <h3 class="social-title">Síguenos en redes</h3>
+            <div class="social-icons">
+                <a href="https://www.instagram.com/https://www.instagram.com/shopjrsport?dmpr=MjNqcHppOW9idXp2"
+                   class="social-icon instagram"
+                   target="_blank"
+                   rel="noopener noreferrer"
+                   aria-label="Síguenos en Instagram">
+                    <i class="fab fa-instagram"></i>
+                </a>
+            </div>
+            <p class="social-text">
+                Síguenos en Instagram para ver novedades, ofertas y nuevos modelos.
+            </p>
         </div>
     </section>
 
+    <!-- ===== FOOTER ===== -->
     <footer>
         <div class="container">
             <p>&copy; JR SPORT SHOP - Jehovan Rincón</p>
         </div>
     </footer>
 
-    <!-- SCRIPTS -->
+    <!-- ===== SCRIPTS ===== -->
     <script src="/tienda_zapatos/components/header.js"></script>
     <script src="/tienda_zapatos/js/script.js?v=2"></script>
     <script src="/tienda_zapatos/js/buscador.js"></script>
+    <script src="/tienda_zapatos/js/intro-nike.js"></script>
+    <script src="/tienda_zapatos/js/video.js"></script>
 </body>
 </html>

@@ -1,0 +1,103 @@
+/* ===== BARRA DE MARCAS EN MOVIMIENTO (CIAN FINO) ===== */
+.brands-marquee {
+    background: #000000;
+    padding: 14px 0;
+    overflow: hidden;
+    position: relative;
+    border-top: 1px solid rgba(0, 194, 255, 0.15);
+    border-bottom: 1px solid rgba(0, 194, 255, 0.15);
+    z-index: 9;
+}
+
+.brands-marquee::before,
+.brands-marquee::after {
+    content: "";
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    width: 100px;
+    z-index: 2;
+    pointer-events: none;
+}
+
+.brands-marquee::before {
+    left: 0;
+    background: linear-gradient(to right, #000 0%, transparent 100%);
+}
+
+.brands-marquee::after {
+    right: 0;
+    background: linear-gradient(to left, #000 0%, transparent 100%);
+}
+
+.marquee-track {
+    display: flex;
+    width: max-content;
+    animation: marqueeScroll 30s linear infinite;
+}
+
+.brands-marquee:hover .marquee-track {
+    animation-play-state: paused;
+}
+
+.marquee-content {
+    display: flex;
+    align-items: center;
+    gap: 32px;
+    padding-right: 32px;
+    flex-shrink: 0;
+}
+
+.marquee-content span {
+    font-size: clamp(0.75rem, 1.4vw, 1rem);
+    font-weight: 400;
+    letter-spacing: 0.35em;
+    text-transform: uppercase;
+    color: rgba(255, 255, 255, 0.65);
+    white-space: nowrap;
+    transition: color 0.3s ease, text-shadow 0.3s ease;
+}
+
+.marquee-content span:hover {
+    color: #00c2ff;
+    text-shadow: 0 0 20px rgba(0, 194, 255, 0.6);
+}
+
+.marquee-content .dot {
+    color: rgba(0, 194, 255, 0.75);
+    font-size: clamp(0.45rem, 0.8vw, 0.65rem);
+    font-weight: 300;
+    letter-spacing: 0;
+}
+
+@keyframes marqueeScroll {
+    from { transform: translateX(0); }
+    to   { transform: translateX(-50%); }
+}
+
+@media (max-width: 768px) {
+    .brands-marquee {
+        padding: 10px 0;
+    }
+
+    .marquee-content {
+        gap: 22px;
+        padding-right: 22px;
+    }
+
+    .marquee-content span {
+        font-size: 0.7rem;
+        letter-spacing: 0.25em;
+    }
+
+    .brands-marquee::before,
+    .brands-marquee::after {
+        width: 50px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .marquee-track {
+        animation: none;
+    }
+}
