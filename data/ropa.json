@@ -1,6 +1,195 @@
 {
   "productos": [
     {
+  "numero": "38",
+  "nombre": "Jeans baggy Grey Washed",
+  "precio": "$30.00",
+  "badge": "Nuevo",
+  "categoria": "pantalones",
+  "marca": "nike",
+  "genero": "Unisex",
+  "material": "Algodón 100%",
+  "origen": "Caracas",
+  "descripcion": "Viste con el mejor calidad.",
+  "stock": "3",
+  "imagenes": [
+    "imagenes_ropa/Jeans baggy Grey Washed.jpg"
+    ],
+  "tallas": ["30","32","34","36","38"],
+  "tallas_agotadas": [""],
+  "colores": ["Gris deslavado"],
+  "colores_agotados": [""],
+  "categoria_link": "pantalones.html"
+},
+    {
+  "numero": "37",
+  "nombre": "Jeans Baggy Barrel-leg",
+  "precio": "$30.00",
+  "badge": "Nuevo",
+  "categoria": "pantalones",
+  "marca": "nike",
+  "genero": "Unisex",
+  "material": "Algodón 100%",
+  "origen": "Caracas",
+  "descripcion": "Viste con el mejor calidad.",
+  "stock": "3",
+  "imagenes": [
+    "imagenes_ropa/Jeans Baggy Barrel-leg.jpg"
+    ],
+  "tallas": ["30","32","34","36","38"],
+  "tallas_agotadas": [""],
+  "colores": ["Gris Oscuro"],
+  "colores_agotados": [""],
+  "categoria_link": "pantalones.html"
+},
+    {
+  "numero": "36",
+  "nombre": "Jeans Corte Recto negro deslavado",
+  "precio": "$30.00",
+  "badge": "Nuevo",
+  "categoria": "pantalones",
+  "marca": "nike",
+  "genero": "Unisex",
+  "material": "Algodón 100%",
+  "origen": "Caracas",
+  "descripcion": "Viste con el mejor calidad.",
+  "stock": "3",
+  "imagenes": [
+    "imagenes_ropa/Jeans Corte Recto negro deslavado.jpg"
+    ],
+  "tallas": ["30","32","34","36","38"],
+  "tallas_agotadas": [""],
+  "colores": ["Negro deslavado"],
+  "colores_agotados": [""],
+  "categoria_link": "pantalones.html"
+},
+  {
+  "numero": "35",
+  "nombre": "Jeans rasgado corte recto",
+  "precio": "$30.00",
+  "badge": "Nuevo",
+  "categoria": "pantalones",
+  "marca": "nike",
+  "genero": "Unisex",
+  "material": "Algodón 100%",
+  "origen": "Caracas",
+  "descripcion": "Viste con el mejor calidad.",
+  "stock": "3",
+  "imagenes": [
+    "imagenes_ropa/Jeans rasgado corte recto.jpg"
+    ],
+  "tallas": ["30","32","34","36","38"],
+  "tallas_agotadas": [""],
+  "colores": ["Azul prelavado"],
+  "colores_agotados": [""],
+  "categoria_link": "pantalones.html"
+},
+    {
+  "numero": "34",
+  "nombre": "Pantalones Jeans Baggys",
+  "precio": "$30.00",
+  "badge": "Nuevo",
+  "categoria": "pantalones",
+  "marca": "nike",
+  "genero": "Hombre",
+  "material": "Algodón 100%",
+  "origen": "Caracas",
+  "descripcion": "Viste con el mejor calidad.",
+  "stock": "3",
+  "imagenes": [
+    "imagenes_ropa/Pantalones Jeans Baggys.jpg"
+    ],
+  "tallas": ["30","32","34","36","38"],
+  "tallas_agotadas": [""],
+  "colores": ["Negro","Gris Oscuro","Azul claro deslavado","Azul mezclilla"],
+  "colores_agotados": [""],
+  "categoria_link": "pantalones.html"
+},
+  {
+  "numero": "33",
+  "nombre": "Pantalón corte recto baggy negro prelavado",
+  "precio": "$30.00",
+  "badge": "Nuevo",
+  "categoria": "pantalones",
+  "marca": "nike",
+  "genero": "Hombre",
+  "material": "Algodón 100%",
+  "origen": "Caracas",
+  "descripcion": "Viste con el mejor calidad.",
+  "stock": "3",
+  "imagenes": [
+    "imagenes_ropa/Pantalón corte recto baggy negro prelavado.jpg"
+    ],
+  "tallas": ["30","32","34","36","38"],
+  "tallas_agotadas": [""],
+  "colores": ["Negro"],
+  "colores_agotados": [""],
+  "categoria_link": "pantalones.html"
+},
+    {
+  "numero": "32",
+  "nombre": "Baggys rasgado negro",
+  "precio": "$30.00",
+  "badge": "Nuevo",
+  "categoria": "pantalones",
+  "marca": "nike",
+  "genero": "Hombre",
+  "material": "Algodón 100%",
+  "origen": "Caracas",
+  "descripcion": "Viste con el mejor calidad.",
+  "stock": "3",
+  "imagenes": [
+    "imagenes_ropa/Baggys rasgado negro.jpg"
+    ],
+  "tallas": ["30","32","34","36","38"],
+  "tallas_agotadas": [""],
+  "colores": ["Negro"],
+  "colores_agotados": [""],
+  "categoria_link": "pantalones.html"
+},
+  {
+  "numero": "31",
+  "nombre": "Pantalon double knee",
+  "precio": "$30.00",
+  "badge": "Nuevo",
+  "categoria": "pantalones",
+  "marca": "nike",
+  "genero": "Hombre",
+  "material": "Algodón 100%",
+  "origen": "Caracas",
+  "descripcion": "Viste con el mejor calidad.",
+  "stock": "3",
+  "imagenes": [
+    "imagenes_ropa/Pantalon double knee.jpg"
+    ],
+  "tallas": ["30","32","34","36","38"],
+  "tallas_agotadas": [""],
+  "colores": ["Gris"],
+  "colores_agotados": [""],
+  "categoria_link": "pantalones.html"
+},
+  {
+  "numero": "30",
+  "nombre": "Jeans baggy negro",
+  "precio": "$30.00",
+  "badge": "Nuevo",
+  "categoria": "pantalones",
+  "marca": "nike",
+  "genero": "Hombre",
+  "material": "Algodón 100%",
+  "origen": "Caracas",
+  "descripcion": "Viste con el mejor calidad.",
+  "stock": "3",
+  "imagenes": [
+    "imagenes_ropa/Jeans baggy negro.jpg"
+    ],
+  "tallas": ["30","32","34","36","38"],
+  "tallas_agotadas": [""],
+  "colores": ["Negro"],
+  "colores_agotados": [""],
+  "categoria_link": "pantalones.html"
+},
+    {
   "numero": "29",
   "nombre": "Track pants verde",
   "precio": "$14.00",

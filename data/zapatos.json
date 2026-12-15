@@ -1,6 +1,26 @@
 {
   "productos": [
     {
+      "numero": "237",
+      "nombre": "Air Jordan 1 Low Paris",
+      "precio": "$50.00",
+      "badge": "Nuevo",
+      "categoria": "Triple A",
+      "marca": "Jordan",
+      "genero": "Unisex",
+      "material": "Silicon + Algodon + Gamusa",
+      "origen": "Caracas",
+      "descripcion": "Las Air Jordan 1 Low Paris la mejor calidad y al mejor precio, cordones adicionales color gris.",
+      "stock": "4",
+      "imagenes": [
+        "imagenes/Air Jordan 1 Low Paris1.jpg",
+        "imagenes/Air Jordan 1 Low Paris2.jpg"
+      ],
+      "tallas": [36, 37, 38, 39, 40],
+      "tallas_agotadas": [41, 42, 43, 44, 45],
+      "categoria_link": "Triple_A.html"  
+    },
+    {
       "numero": "236",
       "nombre": "Nike Air Force 1 Foamposite Pro Cup",
       "precio": "$65.00",
@@ -137,7 +157,7 @@
     {
       "numero": "229",
       "nombre": "Alexander McQueen Sneaker Blancas",
-      "precio": "$68.00",
+      "precio": "$65.00",
       "badge": "Nuevo",
       "categoria": "Top Quality",
       "marca": "Alexander McQueen",
@@ -156,7 +176,7 @@
     {
       "numero": "228",
       "nombre": "Alexander McQueen Sneaker Black",
-      "precio": "$68.00",
+      "precio": "$65.00",
       "badge": "Nuevo",
       "categoria": "Top Quality",
       "marca": "Alexander McQueen",
@@ -281,7 +301,7 @@
       "material": "Silicon + Algodon + Gamusa",
       "origen": "Caracas",
       "descripcion": "El mejor calzado.",
-      "stock": "4",
+      "stock": "0",
       "imagenes": [
         "imagenes/Dior B30 negras1.jpg"
       ],
@@ -300,7 +320,7 @@
       "material": "Silicon + Algodon + Gamusa",
       "origen": "Caracas",
       "descripcion": "El mejor calzado.",
-      "stock": "4",
+      "stock": "0",
       "imagenes": [
         "imagenes/Dior B30 Blancas TripleA.jpg"
       ],
@@ -573,7 +593,7 @@
       "material": "Silicon + Algodon + Gamusa",
       "origen": "Caracas",
       "descripcion": "El mejor calzado.",
-      "stock": "4",
+      "stock": "0",
       "imagenes": [
         "imagenes/Nike NOCTA Hot Step 2 white.jpg"
       ],
@@ -1741,7 +1761,7 @@
     {
       "numero": "147",
       "nombre": "Nike Air Force One Black",
-      "precio": "$32.00",
+      "precio": "$30.00",
       "badge": "Nuevo",
       "categoria": "Triple A",
       "marca": "nike",
@@ -1754,8 +1774,8 @@
         "imagenes/Air Force One Black1.jpg",
         "imagenes/Air Force One Black2.jpg"
       ],
-      "tallas": [36, 44, 45],
-      "tallas_agotadas": [37, 38, 39, 40, 41, 42, 43],
+      "tallas": [36, 37, 38, 39, 40, 41, 42, 43, 44, 45],
+      "tallas_agotadas": [],
       "categoria_link": "Triple_A.html"
     },
     {
@@ -2126,7 +2146,7 @@
     {
       "numero": "129",
       "nombre": "Air Force One x Drake Blancas White",
-      "precio": "$45.00",
+      "precio": "$50.00",
       "badge": "Nuevo",
       "categoria": "Triple A",
       "marca": "Nike",
@@ -2138,8 +2158,8 @@
       "imagenes": [
         "imagenes/Air Force One x Drake Blancas White.jpg"
       ],
-      "tallas": [36, 37, 38, 39, 40, 41, 43, 44, 42, 45],
-      "tallas_agotadas": [],
+      "tallas": [36, 37, 38, 39, 40],
+      "tallas_agotadas": [41, 43, 44, 42, 45],
       "categoria_link": "Triple_A.html"
     },
     {
@@ -2220,7 +2240,7 @@
     {
       "numero": "124",
       "nombre": "Adidas Yeezy 700 V3 Azael",
-      "precio": "$38.00",
+      "precio": "$45.00",
       "categoria": "Triple A",
       "marca": "Adidas",
       "genero": "Unisex",
@@ -2232,14 +2252,14 @@
         "imagenes/Adidas Yeezy 700 V3 Azael1.jpg",
         "imagenes/Adidas Yeezy 700 V3 Azael2.jpg"
       ],
-      "tallas": [40, 41, 43, 44, 42, 45],
-      "tallas_agotadas": [36, 37, 38, 39],
+      "tallas": [36, 37, 38, 39, 40, 41, 43, 44, 42, 45],
+      "tallas_agotadas": [],
       "categoria_link": "Triple_A.html"
     },
     {
       "numero": "123",
       "nombre": "Adidas Yeezy 700 V3 Dark Glow",
-      "precio": "$38.00",
+      "precio": "$50.00",
       "categoria": "Triple A",
       "marca": "Adidas",
       "genero": "Unisex",
@@ -2251,8 +2271,8 @@
         "imagenes/Adidas Yeezy 700 V3 Dark Glow1.jpg",
         "imagenes/Adidas Yeezy 700 V3 Dark Glow2.jpg"
       ],
-      "tallas": [40, 41, 43, 44, 42, 45],
-      "tallas_agotadas": [36, 37, 38, 39],
+      "tallas": [36, 37, 38, 39, 40, 41, 43, 44, 42, 45],
+      "tallas_agotadas": [],
       "categoria_link": "Triple_A.html"
     },
     {
@@ -3054,7 +3074,7 @@
     {
       "numero": "83",
       "nombre": "Air Force x Nocta",
-      "precio": "$70.00",
+      "precio": "$60.00",
       "categoria": "Top Quality",
       "marca": "Nike",
       "genero": "Unisex",
@@ -3075,14 +3095,14 @@
     {
       "numero": "82",
       "nombre": "Dior B30 Negras con Blanco",
-      "precio": "$70.00",
+      "precio": "$65.00",
       "categoria": "Top Quality",
       "marca": "Dior",
       "genero": "Unisex",
       "material": "Malla + Caucho",
       "origen": "Importado",
       "descripcion": "Calzado precioso y comodo.",
-      "stock": 4,
+      "stock": 5,
       "imagenes": [
         "imagenes/Dior B30 Negras con Blanco1.jpg",
         "imagenes/Dior B30 Negras con Blanco2.jpg",
@@ -3095,14 +3115,14 @@
     {
       "numero": "81",
       "nombre": "Dior B30 blancas gris",
-      "precio": "$70.00",
+      "precio": "$65.00",
       "categoria": "Top Quality",
       "marca": "Dior",
       "genero": "Unisex",
       "material": "Malla + Caucho",
       "origen": "Importado",
       "descripcion": "Calzado precioso y comodo.",
-      "stock": 4,
+      "stock": 0,
       "imagenes": [
         "imagenes/Dior B30 blancas gris1.jpg",
         "imagenes/Dior B30 blancas gris2.jpg",
@@ -3263,7 +3283,7 @@
     {
       "numero": "73",
       "nombre": "Air Force One x Drake Blancas",
-      "precio": "$70.00",
+      "precio": "$60.00",
       "categoria": "Top Quality",
       "marca": "Nike",
       "genero": "Unisex",
@@ -3278,8 +3298,8 @@
         "imagenes/Air Force One x Drake Blancas4.jpg",
         "imagenes/Air Force One x Drake Blancas5.jpg"
       ],
-      "tallas": [36, 37, 38, 39, 40, 41, 45],
-      "tallas_agotadas": [ 42, 43, 44],
+      "tallas": [36, 37, 38, 39, 40, 41, 42, 43, 44, 45],
+      "tallas_agotadas": [],
       "categoria_link": "Top_Quality.html"
     },
     {
@@ -3647,7 +3667,7 @@
     {
       "numero": "54",
       "nombre": "Dior B30 Negra",
-      "precio": "$70.00",
+      "precio": "$65.00",
       "categoria": "Top Quality",
       "marca": "Dior",
       "genero": "Unisex",
@@ -4542,7 +4562,7 @@
     {
       "numero": "8",
       "nombre": "Air Jordan 4 Retro Black Cat",
-      "precio": "$70.00",
+      "precio": "$56.00",
       "categoria": "Top Quality",
       "marca": "Jordan",
       "genero": "Unisex",
@@ -4555,28 +4575,6 @@
       ],
       "tallas": [36, 37, 38, 39, 40, 41, 42, 43, 44],
       "tallas_agotadas": [],
-      "categoria_link": "Top_Quality.html"
-    },
-    {
-      "numero": "7",
-      "nombre": "Air Jordan 1 Low x Eastside Golf",
-      "precio": "$55.00",
-      "categoria": "Top Quality",
-      "marca": "Jordan",
-      "genero": "Unisex",
-      "material": "Cuero + Gamuza",
-      "origen": "Importado",
-      "descripcion": "La colaboración entre Air Jordan y Eastside Golf trae una versión única de la clásica silueta. Con detalles inspirados en el golf y un diseño elegante, estas zapatillas son perfectas para destacar tanto en la ciudad como en el campo.",
-      "stock": 3,
-      "imagenes": [
-        "imagenes/Air Jordan 1 Low x Eastside Golf1.jpg",
-        "imagenes/Air Jordan 1 Low x Eastside Golf2.jpg",
-        "imagenes/Air Jordan 1 Low x Eastside Golf3.jpg",
-        "imagenes/Air Jordan 1 Low x Eastside Golf4.jpg",
-        "imagenes/Air Jordan 1 Low x Eastside Golf5.jpg"
-      ],
-      "tallas": [36, 37, 38, 39, 43, 44],
-      "tallas_agotadas": [40, 41, 42, 45],
       "categoria_link": "Top_Quality.html"
     },
     {
@@ -4639,7 +4637,7 @@
     {
       "numero": "2",
       "nombre": "Air Force One Blancas",
-      "precio": "$32.00",
+      "precio": "$30.00",
       "categoria": "Triple A",
       "marca": "Nike",
       "genero": "Unisex",
